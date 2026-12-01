@@ -1,0 +1,7 @@
+node_modules
+dist
+scripts/.pylibs
+scripts/audio_jobs.json
+*.pdf
+.DS_Store
+*.log
